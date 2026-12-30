@@ -414,10 +414,6 @@ ul,ol{list-style:none}
 .stat span{display:block;font-size:.8rem;color:var(--muted);margin-top:10px;line-height:1.4}
 .about-text p{color:var(--muted);font-size:1.06rem;margin-bottom:22px}
 .about-text .lead{font-size:clamp(1.15rem,1.6vw,1.32rem);color:var(--text);line-height:1.6}
-.dropcap::first-letter{
-  float:left;font-family:var(--font-display);font-weight:800;font-size:4.6em;line-height:.82;
-  margin:6px 14px 0 0;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;
-}
 .pull{
   position:relative;margin:40px 0;padding:30px 30px 30px 36px;border-radius:var(--radius);
   background:var(--grad-soft);border:1px solid var(--line-2);
@@ -768,7 +764,7 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
 .member .member-foot{margin-top:auto}
 .member-foot{flex-wrap:wrap}
 .member-foot .sig{white-space:nowrap}
-.dropcap{display:flow-root}
+.about-text .lead{font-size:clamp(1.3rem,2vw,1.6rem);font-weight:600;line-height:1.45}
 .member .bullets{margin-bottom:28px}
 .options{display:grid;gap:12px;margin:-8px 0 30px}
 .option{padding:18px 20px;border-radius:var(--radius-sm);background:rgba(139,92,246,.07);border:1px solid var(--line-2)}
@@ -1028,7 +1024,7 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
     </div>
 
     <div class="about-text">
-      <p class="lead dropcap reveal">Dobra pesma nije samo ritam – to je priča u kojoj se publika prepoznaje u prvoj sekundi.</p>
+      <p class="lead reveal"><span class="grad-text">Dobra pesma</span> nije samo ritam – to je priča u kojoj se publika prepoznaje u prvoj sekundi.</p>
       <p class="reveal">Atelje Hita osnovan je sa idejom da izvođačima, menadžerima i produkcijama ponudi zaokružena, emotivno snažna i komercijalno spremna dela u privatnoj, kreativnoj atmosferi.</p>
       <blockquote class="pull reveal">Naš rad počiva na strogoj selekciji, potpunoj pravnoj sigurnosti i diskretnom pristupu svakom klijentu.</blockquote>
       <h3 class="founders-title reveal">Osnivači agencije</h3>
@@ -1451,8 +1447,8 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
     instagram: '',                        // ceo link, npr. 'https://www.instagram.com/...'
     tiktok:    '',
     facebook:  '',
-    wikiKompozitor: 'https://en.wikipedia.org/wiki/Jovan_Adamov',
-    wikiPisac:      ''
+    wikiKompozitor: 'https://sr.wikipedia.org/sr-ec/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%90%D0%B4%D0%B0%D0%BC%D0%BE%D0%B2',
+    wikiPisac:      'https://sr.wikipedia.org/sr-ec/%D0%92%D0%B0%D1%9A%D0%B0_%D0%A7%D0%BE%D0%B1%D0%B0%D0%BD%D0%BE%D0%B2'
   };
 
   const digits = v => v.replace(/\D/g, '');
