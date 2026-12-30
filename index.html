@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VIBRA — Demo pesme i studijska produkcija | Novi Sad</title>
-<meta name="description" content="VIBRA je muzička agencija iz Novog Sada koja nudi katalog gotovih demo pesama. Tekstovi: Vanja Čobanov. Studijska produkcija: Jovan Adamov.">
+<title>Atelje Hita — Ekskluzivni muzički katalog | Novi Sad</title>
+<meta name="description" content="Ekskluzivni autorski katalog pesama za izvođače, menadžere i produkcije. Zakažite privatno slušanje u agenciji Atelje Hita u Novom Sadu.">
 <meta name="theme-color" content="#000000">
 <script>document.documentElement.classList.add('js');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -187,8 +187,8 @@ ul,ol{list-style:none}
 }
 .logo:hover .logo-mark{transform:rotate(-10deg) scale(1.06);box-shadow:0 0 34px rgba(232,121,249,.75)}
 .logo-mark svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:2.2;stroke-linecap:round}
-.logo-text{font-family:var(--font-display);font-weight:800;font-size:1.25rem;letter-spacing:.08em;line-height:1}
-.logo-text small{display:block;font-family:var(--font-body);font-weight:600;font-size:.62rem;letter-spacing:.32em;color:var(--muted);margin-top:5px;text-transform:uppercase}
+.logo-text{font-family:var(--font-display);font-weight:800;font-size:1.05rem;letter-spacing:.04em;line-height:1;white-space:nowrap}
+.logo-text small{display:block;font-family:var(--font-body);font-weight:600;font-size:.6rem;letter-spacing:.08em;color:var(--muted);margin-top:5px;text-transform:uppercase}
 
 .nav ul{display:flex;gap:6px}
 .nav a{
@@ -274,7 +274,7 @@ ul,ol{list-style:none}
 @keyframes livePulse{50%{transform:scale(.6);opacity:.5}}
 .hero-title{
   font-family:var(--font-display);font-weight:800;
-  font-size:clamp(2.2rem,4.3vw,3.9rem);line-height:1.08;letter-spacing:-.03em;margin:26px 0 24px;
+  font-size:clamp(1.9rem,3.2vw,2.9rem);line-height:1.12;letter-spacing:-.03em;margin:26px 0 24px;
 }
 .hero-title .grad-text{filter:drop-shadow(0 0 28px rgba(168,85,247,.45))}
 .hero-sub{font-size:clamp(1.02rem,1.4vw,1.18rem);color:var(--muted);max-width:560px}
@@ -325,7 +325,7 @@ ul,ol{list-style:none}
   animation:spin 4s linear infinite;animation-play-state:paused;transition:background .5s;
 }
 .vinyl::before{ /* label text ring so the rotation is clearly visible */
-  content:'VIBRA · DEMO · VIBRA · DEMO ·';position:absolute;left:50%;top:38%;transform:translateX(-50%);
+  content:'ATELJE HITA · ATELJE HITA ·';position:absolute;left:50%;top:38%;transform:translateX(-50%);
   font-family:var(--font-display);font-size:.5rem;font-weight:700;letter-spacing:.2em;color:rgba(0,0,0,.55);white-space:nowrap;
 }
 .vinyl::after{content:'';position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 30deg,transparent 0 20%,rgba(255,255,255,.12) 25%,transparent 32% 70%,rgba(255,255,255,.08) 75%,transparent 82%)}
@@ -650,7 +650,7 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
 .footer-col .social a:hover{color:#fff;padding:0}
 .footer-big{
   margin-top:70px;font-family:var(--font-display);font-weight:800;text-align:center;line-height:.9;
-  font-size:clamp(4rem,17vw,15rem);letter-spacing:-.04em;
+  font-size:clamp(1.8rem,8.4vw,7.6rem);white-space:nowrap;letter-spacing:-.04em;
   color:transparent;user-select:none;
   background:linear-gradient(180deg,rgba(168,85,247,.28),rgba(168,85,247,.04) 85%);-webkit-background-clip:text;background-clip:text;
 }
@@ -753,6 +753,39 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
 .toast span{font-size:.85rem;color:var(--muted)}
 
 /* =========================================================
+   13b. ATELJE HITA additions (reuse the existing look)
+   ========================================================= */
+.founders-title{font-family:var(--font-display);font-size:1rem;font-weight:600;margin:36px 0 16px}
+.pillars.founders{grid-template-columns:repeat(2,1fr);margin-top:0}
+.founder{display:flex;align-items:center;gap:18px}
+.founder .avatar{width:72px;height:72px}
+.founder .avatar span{font-size:1.1rem}
+.founder .svc-link{font-size:.86rem;margin-top:8px}
+.founder .svc-link .ico{width:16px;height:16px;margin:0;color:inherit}
+.avatar span .ico{width:36px;height:36px;color:var(--violet-3)}
+.team-grid{align-items:start}
+.member{display:flex;flex-direction:column}
+.member .member-foot{margin-top:auto}
+.member-foot{flex-wrap:wrap}
+.member-foot .sig{white-space:nowrap}
+.dropcap{display:flow-root}
+.member .bullets{margin-bottom:28px}
+.options{display:grid;gap:12px;margin:-8px 0 30px}
+.option{padding:18px 20px;border-radius:var(--radius-sm);background:rgba(139,92,246,.07);border:1px solid var(--line-2)}
+.option h4{display:flex;align-items:center;gap:12px;font-size:.98rem;font-weight:700;margin-bottom:8px}
+.option h4 b{width:28px;height:28px;flex-shrink:0;border-radius:9px;display:grid;place-items:center;background:var(--grad);font-size:.85rem}
+.option p{color:var(--muted);font-size:.92rem;line-height:1.55}
+.deck-intro .section-title{font-size:clamp(1.7rem,3vw,2.5rem);line-height:1.15}
+.t-card h3{font-family:var(--font-display);font-size:1.1rem;font-weight:600;line-height:1.35;margin-bottom:12px}
+.t-card p{color:var(--muted)}
+.t-controls[hidden]{display:none}
+.info-msg{flex:1;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.info-btns{display:flex;gap:8px}
+.info-btns .btn{padding:9px 16px}
+.legal{margin:34px auto 0;max-width:920px;text-align:center;color:var(--muted);font-size:.82rem;line-height:1.65}
+.legal strong{color:var(--text)}
+
+/* =========================================================
    14. RESPONSIVE
    ========================================================= */
 @media (max-width:1100px){
@@ -776,12 +809,16 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
 }
 @media (max-width:640px){
   .container{width:calc(100% - 36px)}
-  .hero-title{font-size:clamp(1.9rem,8.6vw,2.6rem)}
+  .hero-title{font-size:clamp(1.6rem,7.2vw,2.2rem)}
   .hero-cta .btn{flex:1 1 100%}
   .stats,.pillars{grid-template-columns:1fr}
   .stats{grid-template-columns:repeat(3,1fr)}
   .stat{padding:16px 12px}
   .form-row{grid-template-columns:1fr}
+  .pillars.founders{grid-template-columns:1fr}
+  .svc-head h3{font-size:.76rem;line-height:1.2}
+  .deck-intro .section-title{font-size:clamp(1.15rem,5.4vw,1.5rem)}
+  .hero .eyebrow{letter-spacing:.06em;font-size:.68rem}
   .member-top{flex-direction:column;align-items:flex-start;gap:16px}
   .footer-grid{grid-template-columns:1fr}
   .map{height:300px}
@@ -816,6 +853,9 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
   <defs>
     <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></symbol>
     <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14 21v-7.5h2.7l.5-3.3H14V8.2c0-1 .5-1.8 1.9-1.8h1.4V3.6C16.9 3.5 16 3.4 15 3.4c-2.700 0-4.400 1.600-4.400 4.500v2.300H7.700v3.300h2.900V21"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6.500" cy="18" r="2.500"/><circle cx="17.500" cy="16" r="2.500"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.500 3v5.500c0 4.600-3.100 8-7.500 9.500-4.400-1.500-7.500-4.900-7.500-9.500V6z"/><path d="M8.800 12l2.300 2.300 4.200-4.600"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
     <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M3 21l1.65-4.8A9 9 0 1 1 7.8 19.96z"/><path d="M9 8.7c0 3.1 3.1 6.3 6.3 6.3l1.2-1.4-1.9-1-1 .8a4.6 4.6 0 0 1-2.3-2.3l.8-1-1-1.9z"/></symbol>
     <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
@@ -854,30 +894,27 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
 <!-- ============ HEADER ============ -->
 <header class="site-header" id="top">
   <div class="container nav-inner">
-    <a href="#home" class="logo" aria-label="VIBRA — početna">
+    <a href="#home" class="logo" aria-label="Atelje Hita — početna">
       <span class="logo-mark">
         <svg viewBox="0 0 24 24"><path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 11v2"/></svg>
       </span>
-      <span class="logo-text">VIBRA<small>Demo studio</small></span>
+      <span class="logo-text">ATELJE HITA<small>Ekskluzivni muzički katalog</small></span>
     </a>
 
     <nav class="nav" aria-label="Glavna navigacija">
       <ul>
-        <li><a href="#home" data-nav class="active">Početna</a></li>
-        <li><a href="#o-nama" data-nav>O nama</a></li>
-        <li><a href="#tim" data-nav>Naš tim</a></li>
-        <li><a href="#usluge" data-nav>Usluge</a></li>
-        <li><a href="#kontakt" data-nav>Kontakt</a></li>
+        <li><a href="#o-agenciji" data-nav>O agenciji</a></li>
+        <li><a href="#katalog" data-nav>Katalog</a></li>
+        <li><a href="#proces" data-nav>Proces rada</a></li>
+        <li><a href="#kontakt" data-nav>Kontakt i zakazivanje</a></li>
       </ul>
     </nav>
 
     <div class="nav-right">
-      <!-- TODO: zamenite placeholder linkove pravim nalozima -->
       <div class="social">
-        <a href="https://www.tiktok.com/@vibra.demo" target="_blank" rel="noopener" aria-label="TikTok"><svg class="ico"><use href="#i-tiktok"/></svg></a>
-        <a href="https://www.instagram.com/vibra.demo" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ico"><use href="#i-instagram"/></svg></a>
-        <a href="mailto:info@vibra-demo.rs" aria-label="Email"><svg class="ico"><use href="#i-mail"/></svg></a>
-        <a href="https://wa.me/381600000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ico"><use href="#i-whatsapp"/></svg></a>
+        <a href="#kontakt" data-link="instagram" aria-label="Instagram" title="Instagram"><svg class="ico"><use href="#i-instagram"/></svg></a>
+        <a href="#kontakt" data-link="tiktok" aria-label="TikTok" title="TikTok"><svg class="ico"><use href="#i-tiktok"/></svg></a>
+        <a href="#kontakt" data-link="facebook" aria-label="Facebook" title="Facebook"><svg class="ico"><use href="#i-facebook"/></svg></a>
       </div>
       <button class="burger" aria-label="Otvori meni" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
     </div>
@@ -886,17 +923,15 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
 
 <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
   <ul>
-    <li><a href="#home" data-nav>Početna</a></li>
-    <li><a href="#o-nama" data-nav>O nama</a></li>
-    <li><a href="#tim" data-nav>Naš tim</a></li>
-    <li><a href="#usluge" data-nav>Usluge</a></li>
-    <li><a href="#kontakt" data-nav>Kontakt</a></li>
+    <li><a href="#o-agenciji" data-nav>O agenciji</a></li>
+    <li><a href="#katalog" data-nav>Katalog</a></li>
+    <li><a href="#proces" data-nav>Proces rada</a></li>
+    <li><a href="#kontakt" data-nav>Kontakt i zakazivanje</a></li>
   </ul>
   <div class="social">
-    <a href="https://www.tiktok.com/@vibra.demo" target="_blank" rel="noopener" aria-label="TikTok"><svg class="ico"><use href="#i-tiktok"/></svg></a>
-    <a href="https://www.instagram.com/vibra.demo" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ico"><use href="#i-instagram"/></svg></a>
-    <a href="mailto:info@vibra-demo.rs" aria-label="Email"><svg class="ico"><use href="#i-mail"/></svg></a>
-    <a href="https://wa.me/381600000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ico"><use href="#i-whatsapp"/></svg></a>
+    <a href="#kontakt" data-link="instagram" aria-label="Instagram" title="Instagram"><svg class="ico"><use href="#i-instagram"/></svg></a>
+    <a href="#kontakt" data-link="tiktok" aria-label="TikTok" title="TikTok"><svg class="ico"><use href="#i-tiktok"/></svg></a>
+    <a href="#kontakt" data-link="facebook" aria-label="Facebook" title="Facebook"><svg class="ico"><use href="#i-facebook"/></svg></a>
   </div>
 </div>
 
@@ -913,27 +948,27 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
 
   <div class="container hero-inner">
     <div class="hero-copy">
-      <span class="eyebrow reveal"><i class="live-dot"></i> Demo agencija · Novi Sad</span>
-      <h1 class="hero-title reveal" style="--d:.08s" data-type="45" aria-label="Vaš sledeći hit već je napisan.">Vaš sledeći hit <span class="grad-text">već je napisan.</span></h1>
+      <span class="eyebrow reveal"><i class="live-dot"></i> Ekskluzivni muzički katalog · Novi Sad</span>
+      <h1 class="hero-title reveal" style="--d:.08s" data-type="38" aria-label="Vaša sledeća velika pesma već postoji. Dođite da je čujete uživo.">Vaša sledeća velika pesma <span class="grad-text">već postoji.</span> Dođite da je čujete uživo.</h1>
       <p class="hero-sub reveal" style="--d:.16s" data-type="14">
-        Katalog gotovih, studijski doteranih demo pesama — tekstovi <strong>Vanje Čobanova</strong>, muzika nastala uz pomoć AI alata.
-        Izaberite pesmu, preuzmite je kao svoju i snimite je sami ili u studiju sa kompozitorom <strong>Jovanom Adamovim</strong>.
+        Ekskluzivni autorski katalog sa proverenim pesmama za <strong>izvođače, menadžere i produkcije</strong>.
+        Zakažite privatni termin u agenciji i preslušajte dela pažljivo birana za vaš glas.
       </p>
       <div class="hero-cta reveal" style="--d:.24s">
-        <a href="#kontakt" class="btn btn-primary">Zakažite svoj demo <svg class="ico"><use href="#i-arrow"/></svg></a>
-        <a href="#usluge" class="btn btn-ghost">Kako radimo</a>
+        <a href="#kontakt" class="btn btn-primary">Zakažite privatno slušanje <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <a href="#proces" class="btn btn-ghost">Kako radimo</a>
       </div>
       <ul class="hero-meta reveal" style="--d:.32s">
-        <li><strong>50–100</strong><span>demo pesama u katalogu</span></li>
-        <li><strong>AI + autor</strong><span>tehnologija i ljudski potpis</span></li>
-        <li><strong>1 pesma</strong><span>jedan vlasnik — ekskluzivno</span></li>
+        <li><strong>2 kataloga</strong><span>klasični i savremeni</span></li>
+        <li><strong>Uživo</strong><span>privatno slušanje u agenciji</span></li>
+        <li><strong>Vaš izbor</strong><span>naš studio ili vaš tim</span></li>
       </ul>
     </div>
 
     <div class="hero-visual reveal" style="--d:.2s">
       <div class="player playing" id="player" data-glow>
         <div class="player-cover">
-          <span class="player-badge" data-t="badge">DEMO #027</span>
+          <span class="player-badge" data-t="badge">KATALOG 1</span>
           <div class="vinyl-wrap"><div class="vinyl"></div></div>
           <div class="tonearm" aria-hidden="true">
             <svg viewBox="0 0 60 120">
@@ -943,13 +978,13 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
               <rect x="12" y="99" width="16" height="10" rx="2" transform="rotate(-35 20 104)" fill="#2a2638" stroke="#d4d0de" stroke-width="1.5"/>
             </svg>
           </div>
-          <button class="cover-arrow prev" type="button" aria-label="Prethodna pesma"><svg class="ico"><use href="#i-left"/></svg></button>
-          <button class="cover-arrow next" type="button" aria-label="Sledeća pesma"><svg class="ico"><use href="#i-right"/></svg></button>
+          <button class="cover-arrow prev" type="button" aria-label="Prethodno"><svg class="ico"><use href="#i-left"/></svg></button>
+          <button class="cover-arrow next" type="button" aria-label="Sledeće"><svg class="ico"><use href="#i-right"/></svg></button>
           <div class="track-count" aria-hidden="true"></div>
         </div>
         <div class="player-info" aria-live="polite">
-          <h3 data-t="title">Ponoć na Dunavu</h3>
-          <p data-t="meta">Pop balada · 92 BPM · ženski vokal</p>
+          <h3 data-t="title">Klasični autorski katalog</h3>
+          <p data-t="meta">Tekst + notni zapis</p>
         </div>
         <div class="eq" aria-hidden="true">
           <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
@@ -959,77 +994,143 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
         <div class="player-progress"><span></span></div>
         <div class="player-time"><span data-t="now">0:00</span><span data-t="dur">3:28</span></div>
         <div class="player-controls">
-          <button class="ctrl ctrl-prev" type="button" aria-label="Prethodna pesma"><svg class="ico"><use href="#i-prev"/></svg></button>
+          <button class="ctrl ctrl-prev" type="button" aria-label="Prethodno"><svg class="ico"><use href="#i-prev"/></svg></button>
           <button class="ctrl ctrl-play" type="button" aria-label="Zaustavi">
             <svg class="ico i-play"><use href="#i-play"/></svg>
             <svg class="ico i-pause"><use href="#i-pause"/></svg>
           </button>
-          <button class="ctrl ctrl-next" type="button" aria-label="Sledeća pesma"><svg class="ico"><use href="#i-next"/></svg></button>
+          <button class="ctrl ctrl-next" type="button" aria-label="Sledeće"><svg class="ico"><use href="#i-next"/></svg></button>
         </div>
         <div class="player-credits">
-          <span>Tekst: Vanja Čobanov</span>
-          <span>Muzika: AI + VIBRA</span>
-          <span>Dostupno</span>
+          <span>Autorska dela</span>
+          <span>Privatno slušanje</span>
+          <span>Novi Sad</span>
         </div>
       </div>
-      <div class="float-chip c2"><b>★</b><div>Studio spreman<small>Produkcija: J. Adamov</small></div></div>
+      <div class="float-chip c2"><b>★</b><div>Privatno slušanje<small>Uživo, u agenciji</small></div></div>
     </div>
   </div>
 
-  <a href="#o-nama" class="scroll-cue" aria-label="Skrolujte do sekcije O nama"><i></i>Skrolujte</a>
+  <a href="#o-agenciji" class="scroll-cue" aria-label="Skrolujte do sekcije O agenciji"><i></i>Skrolujte</a>
 </section>
 
-<!-- ============ O NAMA ============ -->
-<section class="section about" id="o-nama">
+<!-- ============ O AGENCIJI ============ -->
+<section class="section about" id="o-agenciji">
   <div class="container about-grid">
     <div class="about-side">
-      <span class="eyebrow reveal">O nama</span>
-      <h2 class="section-title reveal" style="--d:.08s">Pesma je spremna.<br><span class="grad-text">Čeka vaš glas.</span></h2>
+      <span class="eyebrow reveal">O agenciji</span>
+      <h2 class="section-title reveal" style="--d:.08s">Spoj dramske priče i <span class="grad-text">vrhunske muzike</span></h2>
       <div class="stats reveal" style="--d:.16s">
-        <div class="stat"><strong data-count="100">0</strong><span>demo pesama u katalogu</span></div>
-        <div class="stat"><strong data-count="4">0</strong><span>usluge od ideje do mastera</span></div>
-        <div class="stat"><strong data-count="2">0</strong><span>autora iza svake pesme</span></div>
+        <div class="stat"><strong data-count="2">0</strong><span>kataloga pesama</span></div>
+        <div class="stat"><strong data-count="4">0</strong><span>koraka do master snimka</span></div>
+        <div class="stat"><strong data-count="2">0</strong><span>načina realizacije</span></div>
       </div>
     </div>
 
     <div class="about-text">
-      <p class="lead dropcap reveal">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae justo at lorem luctus fermentum. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas, sed posuere nunc in augue facilisis.</p>
-      <p class="reveal">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit.</p>
-      <blockquote class="pull reveal">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit — sed do eiusmod tempor incididunt ut labore.
-        <cite>— Vanja Čobanov, osnivač</cite>
-      </blockquote>
-      <p class="reveal">Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur.</p>
-      <div class="pillars">
-        <div class="pillar reveal" style="--d:.0s"><svg class="ico"><use href="#i-pen"/></svg><h4>Tekst</h4><p>Lorem ipsum dolor sit amet, consectetur elit.</p></div>
-        <div class="pillar reveal" style="--d:.1s"><svg class="ico"><use href="#i-spark"/></svg><h4>AI kompozicija</h4><p>Sed do eiusmod tempor incididunt ut labore.</p></div>
-        <div class="pillar reveal" style="--d:.2s"><svg class="ico"><use href="#i-mic"/></svg><h4>Studio</h4><p>Ut enim ad minim veniam, quis nostrud.</p></div>
+      <p class="lead dropcap reveal">Dobra pesma nije samo ritam – to je priča u kojoj se publika prepoznaje u prvoj sekundi.</p>
+      <p class="reveal">Atelje Hita osnovan je sa idejom da izvođačima, menadžerima i produkcijama ponudi zaokružena, emotivno snažna i komercijalno spremna dela u privatnoj, kreativnoj atmosferi.</p>
+      <blockquote class="pull reveal">Naš rad počiva na strogoj selekciji, potpunoj pravnoj sigurnosti i diskretnom pristupu svakom klijentu.</blockquote>
+      <h3 class="founders-title reveal">Osnivači agencije</h3>
+      <div class="pillars founders">
+        <div class="pillar founder reveal" style="--d:0s">
+          <div class="avatar"><span>JA</span></div>
+          <div>
+            <h4>Jovan Adamov</h4>
+            <p>Kompozitor</p>
+            <a href="#o-agenciji" class="svc-link" data-link="wikiKompozitor">Wikipedia <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+        <div class="pillar founder reveal" style="--d:.1s">
+          <div class="avatar"><span>VČ</span></div>
+          <div>
+            <h4>Vanja Čobanov</h4>
+            <p>Pisac</p>
+            <a href="#o-agenciji" class="svc-link" data-link="wikiPisac">Wikipedia <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
-      <span>Pop</span><span>✦</span><span>Zabavna</span><span>✦</span><span>Balade</span><span>✦</span><span>Urban</span><span>✦</span><span>Etno-pop</span><span>✦</span><span>Rok</span><span>✦</span><span>Dens</span><span>✦</span>
-      <span>Pop</span><span>✦</span><span>Zabavna</span><span>✦</span><span>Balade</span><span>✦</span><span>Urban</span><span>✦</span><span>Etno-pop</span><span>✦</span><span>Rok</span><span>✦</span><span>Dens</span><span>✦</span>
+      <span>Solo izvođači</span><span>✦</span><span>Bendovi</span><span>✦</span><span>Menadžeri</span><span>✦</span><span>Produkcije</span><span>✦</span><span>Pozorišta</span><span>✦</span><span>Film</span><span>✦</span><span>Festivali</span><span>✦</span>
+      <span>Solo izvođači</span><span>✦</span><span>Bendovi</span><span>✦</span><span>Menadžeri</span><span>✦</span><span>Produkcije</span><span>✦</span><span>Pozorišta</span><span>✦</span><span>Film</span><span>✦</span><span>Festivali</span><span>✦</span>
     </div>
   </div>
 </section>
 
-<!-- ============ USLUGE (deck of cards) ============ -->
-<section class="services" id="usluge">
+<!-- ============ KATALOG ============ -->
+<section class="section team" id="katalog">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow reveal">Naša dva kataloga</span>
+      <h2 class="section-title reveal" style="--d:.08s">Dva puta do vašeg <span class="grad-text">sledećeg hita</span></h2>
+      <p class="reveal" style="--d:.16s">U prostorijama naše agencije možete preslušati dela podeljena u dve jasne celine, u zavisnosti od vašeg senzibiliteta i načina rada.</p>
+    </div>
+
+    <div class="team-grid">
+      <article class="member reveal" data-glow>
+        <div class="member-top">
+          <div class="avatar"><span><svg class="ico"><use href="#i-note"/></svg></span></div>
+          <div>
+            <h3>Klasični autorski katalog</h3>
+            <p class="role">Tekst + notni zapis</p>
+          </div>
+        </div>
+        <ul class="pills"><li>Originalan tekst</li><li>Klavir ili gitara</li><li>Notni zapis</li></ul>
+        <ul class="bullets">
+          <li><strong>Kako nastaje:</strong> Tradicionalnim kompozitorskim putem – spojem originalnog teksta i muzike pisane za klavir ili gitaru, uz kompletan notni zapis i studijski klavirski/vokalni demo.</li>
+          <li><strong>Kome je namenjen:</strong> Solo izvođačima, bendovima, pozorištima, filmskim produkcijama i festivalima koji žele klasičnu autorsku formu od prvog tona.</li>
+          <li><strong>Realizacija:</strong> Delo je spremno za direktnu registraciju kod Sokoja / HDS ZAMP-a, a aranžman i snimanje možete uraditi u našem studiju ili sa svojim timom.</li>
+        </ul>
+        <div class="member-foot">
+          <span class="sig">KATALOG 1</span>
+          <a href="#kontakt" class="btn btn-ghost btn-sm">Zakažite slušanje <svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="member reveal" style="--d:.12s" data-glow>
+        <div class="member-top">
+          <div class="avatar"><span><svg class="ico"><use href="#i-spark"/></svg></span></div>
+          <div>
+            <h3>Savremeni koncept katalog</h3>
+            <p class="role">Autorski tekst + AI-Assisted Demo</p>
+          </div>
+        </div>
+        <ul class="pills"><li>Originalan tekst</li><li>AI radni demo</li><li>Opcija A ili B</li></ul>
+        <ul class="bullets">
+          <li><strong>Kako nastaje:</strong> Na bazi originalnih autorskih tekstova i kreativnih ideja, kreiramo bogate radne demo snimke pomoću savremenih AI alata kako biste već pri prvom slušanju osetili punu energiju, ritam i atmosferu budućeg hita.</li>
+          <li><strong>Kome je namenjen:</strong> Izvođačima i menadžerima koji žele da odmah čuju punu zvučnu sliku pesme pre ulaska u studio.</li>
+          <li><strong>Dva puta realizacije nakon izbora pesme:</strong> Radni demo služi isključivo kao kreativni nacrt. Nakon kupovine, birate kako pesmu dovodite do finalnog izdanja:</li>
+        </ul>
+        <div class="options">
+          <div class="option"><h4><b>A</b> Produkcija u okviru agencije</h4><p>Kompozitor i studio agencije menjaju i prilagođavaju melodiju vašem glasu, pišu originalan aranžman i snimaju žive instrumente, isporučujući vam gotov master snimak.</p></div>
+          <div class="option"><h4><b>B</b> Dorada kod vašeg producenta</h4><p>Preuzimate ekskluzivno pravo na naš autorski tekst i radni demo, i pesmu nosite svom stalnom aranžeru ili studiju koji će uraditi novu muzičku obradu i snimanje po vašoj želji.</p></div>
+        </div>
+        <div class="member-foot">
+          <span class="sig">KATALOG 2</span>
+          <a href="#kontakt" class="btn btn-ghost btn-sm">Zakažite slušanje <svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCES RADA (deck of cards) ============ -->
+<section class="services" id="proces">
   <div class="deck-scroll">
     <div class="deck-sticky">
       <div class="container deck-layout">
         <div class="deck-intro">
-          <span class="eyebrow">Usluge</span>
-          <h2 class="section-title">Od demo snimka <span class="grad-text">do hita.</span></h2>
-          <p class="deck-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+          <span class="eyebrow">Proces rada</span>
+          <h2 class="section-title">Od privatnog slušanja <span class="grad-text">do gotovog master snimka</span></h2>
           <ol class="svc-index">
-            <li><button type="button" data-card="0">Katalog demo pesama</button></li>
-            <li><button type="button" data-card="1">Kupovina i prava</button></li>
-            <li><button type="button" data-card="2">Studijsko snimanje</button></li>
-            <li><button type="button" data-card="3">Produkcija i mastering</button></li>
+            <li><button type="button" data-card="0">Zakazivanje termina</button></li>
+            <li><button type="button" data-card="1">Privatno preslušavanje</button></li>
+            <li><button type="button" data-card="2">Izbor pesme i ugovor</button></li>
+            <li><button type="button" data-card="3">Način realizacije</button></li>
           </ol>
           <div class="deck-progress"><span></span></div>
           <p class="deck-hint">Skrolujte i otvorite špil ↓</p>
@@ -1037,38 +1138,38 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
 
         <div class="deck">
           <article class="svc-card">
-            <header class="svc-head"><span class="svc-num">01</span><h3>Katalog demo pesama</h3><svg class="ico"><use href="#i-disc"/></svg></header>
+            <header class="svc-head"><span class="svc-num">01</span><h3>Zakazivanje termina u agenciji</h3><svg class="ico"><use href="#i-clock"/></svg></header>
             <div class="svc-body">
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum vestibulum. Cras venenatis euismod malesuada, nulla facilisi integer.</p>
-              <ul class="svc-list"><li>Lorem ipsum dolor sit amet</li><li>Consectetur adipiscing elit</li><li>Sed do eiusmod tempor</li></ul>
-              <a href="#kontakt" class="svc-link">Saznajte više <svg class="ico"><use href="#i-arrow"/></svg></a>
+              <p>Javite nam se telefonom, putem WhatsApp-a ili mejlom i rezervišite svoj termin u prostorijama agencije Atelje Hita.</p>
+              <ul class="svc-list"><li>Telefon</li><li>WhatsApp</li><li>Mejl</li></ul>
+              <a href="#kontakt" class="svc-link">Zakažite termin <svg class="ico"><use href="#i-arrow"/></svg></a>
             </div>
             <div class="svc-glow"></div>
           </article>
           <article class="svc-card">
-            <header class="svc-head"><span class="svc-num">02</span><h3>Kupovina i autorska prava</h3><svg class="ico"><use href="#i-contract"/></svg></header>
+            <header class="svc-head"><span class="svc-num">02</span><h3>Privatno preslušavanje</h3><svg class="ico"><use href="#i-disc"/></svg></header>
             <div class="svc-body">
-              <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam eaque ipsa quae ab illo inventore.</p>
-              <ul class="svc-list"><li>Ut enim ad minim veniam</li><li>Quis nostrud exercitation</li><li>Duis aute irure dolor</li></ul>
-              <a href="#kontakt" class="svc-link">Saznajte više <svg class="ico"><use href="#i-arrow"/></svg></a>
+              <p><strong>Listening Session.</strong> U kreativnoj atmosferi puštamo vam pažljivo odabran izbor pesama iz našeg kataloga, prilagođenih vašem vokalu i senzibilitetu.</p>
+              <ul class="svc-list"><li>Pažljivo odabran izbor pesama</li><li>Prema vašem vokalu</li><li>Kreativna atmosfera</li></ul>
+              <a href="#kontakt" class="svc-link">Zakažite termin <svg class="ico"><use href="#i-arrow"/></svg></a>
             </div>
             <div class="svc-glow"></div>
           </article>
           <article class="svc-card">
-            <header class="svc-head"><span class="svc-num">03</span><h3>Studijsko snimanje</h3><svg class="ico"><use href="#i-mic"/></svg></header>
+            <header class="svc-head"><span class="svc-num">03</span><h3>Izbor pesme i ugovor</h3><svg class="ico"><use href="#i-contract"/></svg></header>
             <div class="svc-body">
-              <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi.</p>
-              <ul class="svc-list"><li>Excepteur sint occaecat</li><li>Cupidatat non proident</li><li>Sunt in culpa qui officia</li></ul>
-              <a href="#kontakt" class="svc-link">Saznajte više <svg class="ico"><use href="#i-arrow"/></svg></a>
+              <p>Kada prepoznate pesmu koja je vaša, na licu mesta potpisujemo transparentan autorski ugovor uz jasnu zaštitu kod Sokoja i HDS ZAMP-a.</p>
+              <ul class="svc-list"><li>Pesma koja je vaša</li><li>Transparentan autorski ugovor</li><li>Potpisivanje na licu mesta</li></ul>
+              <a href="#kontakt" class="svc-link">Zakažite termin <svg class="ico"><use href="#i-arrow"/></svg></a>
             </div>
             <div class="svc-glow"></div>
           </article>
           <article class="svc-card">
-            <header class="svc-head"><span class="svc-num">04</span><h3>Produkcija, miks i mastering</h3><svg class="ico"><use href="#i-sliders"/></svg></header>
+            <header class="svc-head"><span class="svc-num">04</span><h3>Izbor načina realizacije</h3><svg class="ico"><use href="#i-sliders"/></svg></header>
             <div class="svc-body">
-              <p>Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur quis autem.</p>
-              <ul class="svc-list"><li>Neque porro quisquam est</li><li>Qui dolorem ipsum quia</li><li>Dolor sit amet consectetur</li></ul>
-              <a href="#kontakt" class="svc-link">Saznajte više <svg class="ico"><use href="#i-arrow"/></svg></a>
+              <p>Odlučujete da li preuzimate pesmu za rad sa svojim timom i producentom, ili odmah ulazite sa nama u studio gde za vas izrađujemo kompletan finalni snimak.</p>
+              <ul class="svc-list"><li>Vaš tim i producent</li><li>Ili naš studio</li><li>Kompletan finalni snimak</li></ul>
+              <a href="#kontakt" class="svc-link">Zakažite termin <svg class="ico"><use href="#i-arrow"/></svg></a>
             </div>
             <div class="svc-glow"></div>
           </article>
@@ -1078,112 +1179,38 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
   </div>
 </section>
 
-<!-- ============ NAŠ TIM ============ -->
-<section class="section team" id="tim">
+<!-- ============ ZAŠTO ATELJE HITA ============ -->
+<section class="section testimonials" id="zasto">
   <div class="container">
     <div class="section-head center">
-      <span class="eyebrow reveal">Naš tim</span>
-      <h2 class="section-title reveal" style="--d:.08s">Dva potpisa. <span class="grad-text">Jedan zvuk.</span></h2>
-      <p class="reveal" style="--d:.16s">Reč i melodija — ljudi koji stoje iza svakog demo snimka u našem katalogu.</p>
+      <span class="eyebrow reveal">Zašto Atelje Hita?</span>
+      <h2 class="section-title reveal" style="--d:.08s">Sigurnost i sloboda <span class="grad-text">za svakog izvođača</span></h2>
     </div>
 
-    <div class="team-grid">
-      <!-- NAPOMENA: biografije su radne verzije — proverite i dopunite stvarnim podacima pre objave -->
-      <article class="member reveal" data-glow>
-        <div class="member-top">
-          <div class="avatar"><span>VČ</span></div>
-          <div>
-            <h3>Vanja Čobanov</h3>
-            <p class="role">Osnivač · autor tekstova · kreativni direktor</p>
-          </div>
-        </div>
-        <ul class="pills"><li>Koncept</li><li>Tekstovi</li><li>AI promptovanje</li></ul>
-        <ul class="bullets">
-          <li><strong>Idejni tvorac agencije</strong> — modela u kom izvođač dobija gotovu, ispoliranu pesmu umesto prazne skice.</li>
-          <li>Piše tekstove za pop, zabavnu i urban scenu, krojene prema boji glasa, godinama i imidžu izvođača.</li>
-          <li>Razvija sopstveni sistem <strong>AI promptovanja</strong> kojim se tekst brzo pretvara u više žanrovskih i aranžmanskih verzija.</li>
-          <li>Kurira katalog od 50–100 demo snimaka i vodi kontrolu kvaliteta svake pesme pre objave.</li>
-          <li>Prvi kontakt za izvođače — od slušanja kataloga do dogovora o pravima.</li>
-        </ul>
-        <div class="member-foot">
-          <span class="sig">REČ · IDEJA · KONCEPT</span>
-          <a href="mailto:info@vibra-demo.rs" class="btn btn-ghost btn-sm">Pišite Vanji <svg class="ico"><use href="#i-arrow"/></svg></a>
-        </div>
-      </article>
-
-      <article class="member reveal" style="--d:.12s" data-glow>
-        <div class="member-top">
-          <div class="avatar"><span>JA</span></div>
-          <div>
-            <h3>Jovan Adamov</h3>
-            <p class="role">Kompozitor · producent · studijski rad</p>
-          </div>
-        </div>
-        <ul class="pills"><li>Kompozicija</li><li>Produkcija</li><li>Studio</li></ul>
-        <ul class="bullets">
-          <li><strong>Iskusni kompozitor i producent</strong> sa dugogodišnjim radom na domaćoj i regionalnoj muzičkoj sceni.</li>
-          <li>Autor kompozicija i aranžmana za brojne izvođače — od pop i zabavne muzike do filmske i scenske.</li>
-          <li>Pretvara AI demo skice u <strong>finalne, radio-spremne produkcije</strong> sa živim instrumentima.</li>
-          <li>Vodi kompletan studijski proces: snimanje vokala, aranžman, miks i mastering.</li>
-          <li>Radi direktno sa izvođačima na interpretaciji, fraziranju i prilagođavanju tonaliteta.</li>
-        </ul>
-        <div class="member-foot">
-          <span class="sig">ZVUK · ARANŽMAN · STUDIO</span>
-          <a href="#kontakt" class="btn btn-ghost btn-sm">Zakažite studio <svg class="ico"><use href="#i-arrow"/></svg></a>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============ UTISCI ============ -->
-<section class="section testimonials" id="utisci">
-  <div class="container">
-    <div class="section-head center">
-      <span class="eyebrow reveal">Utisci</span>
-      <h2 class="section-title reveal" style="--d:.08s">Šta kažu <span class="grad-text">izvođači</span></h2>
-    </div>
-
-    <!-- NAPOMENA: primeri utisaka — zamenite stvarnim recenzijama klijenata pre objave -->
     <div class="t-slider reveal" style="--d:.12s">
       <div class="t-viewport">
         <div class="t-track">
           <div class="t-slide"><div class="t-card" data-glow>
-            <div class="t-top"><div class="stars"><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg></div><svg class="ico t-quote-ico"><use href="#i-quote"/></svg></div>
-            <blockquote>Preslušala sam katalog za jedno popodne i odmah znala koja je pesma moja. Tekst kao da je pisan baš za mene.</blockquote>
-            <div class="t-author"><span class="t-av">MR</span><div><strong>Milica R.</strong><span>Pop pevačica, Beograd</span></div></div>
+            <div class="t-top"><span class="info-ico"><svg class="ico"><use href="#i-disc"/></svg></span><span class="svc-num">01</span></div>
+            <h3>Ekskluzivni pristup katalogu</h3>
+            <p>Sva dela iz našeg kataloga preslušavaju se uživo na privatnim sastancima u agenciji, uz potpunu diskreciju i pažnju posvećenu vašem izrazu.</p>
           </div></div>
           <div class="t-slide"><div class="t-card" data-glow>
-            <div class="t-top"><div class="stars"><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg></div><svg class="ico t-quote-ico"><use href="#i-quote"/></svg></div>
-            <blockquote>Studijski deo je bio vrhunski. Od demo snimka do mastera prošlo je manje vremena nego što sam očekivao.</blockquote>
-            <div class="t-author"><span class="t-av">SM</span><div><strong>Stefan M.</strong><span>Izvođač zabavne muzike, Novi Sad</span></div></div>
+            <div class="t-top"><span class="info-ico"><svg class="ico"><use href="#i-shield"/></svg></span><span class="svc-num">02</span></div>
+            <h3>Potpuna pravna transparentnost</h3>
+            <p>Tačno znate kako je svaka pesma nastala i kako se registruju autorska prava (Sokoj / HDS ZAMP) nakon studijske obrade.</p>
           </div></div>
           <div class="t-slide"><div class="t-card" data-glow>
-            <div class="t-top"><div class="stars"><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg></div><svg class="ico t-quote-ico"><use href="#i-quote"/></svg></div>
-            <blockquote>Bila sam skeptična prema AI muzici, ali demo zvuči kao gotova produkcija. Snimila sam je sama i sve je prošlo glatko.</blockquote>
-            <div class="t-author"><span class="t-av">AK</span><div><strong>Ana K.</strong><span>Kantautorka, Subotica</span></div></div>
-          </div></div>
-          <div class="t-slide"><div class="t-card" data-glow>
-            <div class="t-top"><div class="stars"><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg></div><svg class="ico t-quote-ico"><use href="#i-quote"/></svg></div>
-            <blockquote>Bend je tražio baladu za album. Za nedelju dana imali smo pesmu, prava i termin u studiju.</blockquote>
-            <div class="t-author"><span class="t-av">MP</span><div><strong>Marko P.</strong><span>Frontmen benda, Zrenjanin</span></div></div>
-          </div></div>
-          <div class="t-slide"><div class="t-card" data-glow>
-            <div class="t-top"><div class="stars"><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg></div><svg class="ico t-quote-ico"><use href="#i-quote"/></svg></div>
-            <blockquote>Jasan proces, bez skrivenih stavki. Tačno sam znala šta kupujem i šta dobijam nakon snimanja.</blockquote>
-            <div class="t-author"><span class="t-av">JD</span><div><strong>Jelena D.</strong><span>Pevačica, Kragujevac</span></div></div>
-          </div></div>
-          <div class="t-slide"><div class="t-card" data-glow>
-            <div class="t-top"><div class="stars"><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg><svg class="ico"><use href="#i-star"/></svg></div><svg class="ico t-quote-ico"><use href="#i-quote"/></svg></div>
-            <blockquote>Urban demo koji sam uzeo imao je savršen ritam. Uz par izmena u studiju dobio sam svoj prvi singl.</blockquote>
-            <div class="t-author"><span class="t-av">NV</span><div><strong>Nikola V.</strong><span>Urban izvođač, Niš</span></div></div>
+            <div class="t-top"><span class="info-ico"><svg class="ico"><use href="#i-sliders"/></svg></span><span class="svc-num">03</span></div>
+            <h3>Sloboda izbora produkcije</h3>
+            <p>Bez obavezivanja na jedan studio – radite sa našim kompozitorom i studiom ili sa timom kojem već verujete.</p>
           </div></div>
         </div>
       </div>
       <div class="t-controls">
-        <button class="t-arrow t-prev" aria-label="Prethodni utisak"><svg class="ico"><use href="#i-left"/></svg></button>
-        <div class="t-dots" role="tablist" aria-label="Izbor utiska"></div>
-        <button class="t-arrow t-next" aria-label="Sledeći utisak"><svg class="ico"><use href="#i-right"/></svg></button>
+        <button class="t-arrow t-prev" aria-label="Prethodna kartica"><svg class="ico"><use href="#i-left"/></svg></button>
+        <div class="t-dots" role="tablist" aria-label="Izbor kartice"></div>
+        <button class="t-arrow t-next" aria-label="Sledeća kartica"><svg class="ico"><use href="#i-right"/></svg></button>
       </div>
     </div>
   </div>
@@ -1193,43 +1220,45 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
 <section class="section contact" id="kontakt">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow reveal">Kontakt</span>
-      <h2 class="section-title reveal" style="--d:.08s">Zakažite svoj <span class="grad-text">demo.</span></h2>
-      <p class="reveal" style="--d:.16s">Ostavite poruku i dogovorićemo termin za slušanje kataloga — u studiju u Novom Sadu ili online.</p>
+      <span class="eyebrow reveal">Kontakt i zakazivanje</span>
+      <h2 class="section-title reveal" style="--d:.08s">Zakažite svoj <span class="grad-text">termin u agenciji</span></h2>
+      <p class="reveal" style="--d:.16s">Sva preslušavanja u prostorijama agencije Atelje Hita organizuju se uz prethodni dogovor. Javite nam se direktno:</p>
     </div>
 
     <div class="contact-grid">
-      <!-- TODO: zamenite placeholder kontakt podatke -->
+      <!-- Podaci se menjaju na JEDNOM mestu: objekat SITE na početku <script> dela -->
       <div class="contact-info">
-        <a href="tel:+381600000000" class="info-card reveal" data-glow>
+        <a href="#kontakt" data-link="phone" class="info-card reveal" data-glow>
           <span class="info-ico"><svg class="ico"><use href="#i-phone"/></svg></span>
-          <div><small>Telefon</small><strong>+381 60 000 00 00</strong></div>
+          <div><small>Telefon</small><strong data-text="phone">+381 XX XXX XXXX</strong></div>
         </a>
-        <a href="mailto:info@vibra-demo.rs" class="info-card reveal" style="--d:.06s" data-glow>
-          <span class="info-ico"><svg class="ico"><use href="#i-mail"/></svg></span>
-          <div><small>Email</small><strong>info@vibra-demo.rs</strong></div>
-        </a>
-        <a href="https://www.google.com/maps/search/?api=1&query=Novi+Sad" target="_blank" rel="noopener" class="info-card reveal" style="--d:.12s" data-glow>
-          <span class="info-ico"><svg class="ico"><use href="#i-pin"/></svg></span>
-          <div><small>Adresa</small><strong>Bulevar oslobođenja 00, 21000 Novi Sad</strong></div>
-        </a>
-        <div class="info-card reveal" style="--d:.18s">
-          <span class="info-ico"><svg class="ico"><use href="#i-clock"/></svg></span>
-          <div><small>Radno vreme</small><strong>Pon – Pet · 10:00 – 19:00</strong></div>
+        <div class="info-card reveal" style="--d:.06s" data-glow>
+          <span class="info-ico"><svg class="ico"><use href="#i-whatsapp"/></svg></span>
+          <div class="info-msg"><div><small>WhatsApp / Viber</small><strong>Pošaljite poruku</strong></div>
+            <div class="info-btns"><a href="#kontakt" data-link="whatsapp" class="btn btn-ghost btn-sm">WhatsApp</a><a href="#kontakt" data-link="viber" class="btn btn-ghost btn-sm">Viber</a></div>
+          </div>
         </div>
+        <a href="mailto:kontakt@ateljehita.rs" data-link="email" class="info-card reveal" style="--d:.12s" data-glow>
+          <span class="info-ico"><svg class="ico"><use href="#i-mail"/></svg></span>
+          <div><small>Email</small><strong data-text="email">kontakt@ateljehita.rs</strong></div>
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Novi+Sad" data-link="map" class="info-card reveal" style="--d:.18s" data-glow>
+          <span class="info-ico"><svg class="ico"><use href="#i-pin"/></svg></span>
+          <div><small>Adresa agencije</small><strong data-text="address">Ulica i broj, Novi Sad</strong></div>
+        </a>
         <div class="contact-social reveal" style="--d:.24s">
-          <p>Pratite nas<span>Novi demo snimci svake nedelje</span></p>
+          <p>Pratite nas<span>na društvenim mrežama</span></p>
           <div class="social">
-            <a href="https://www.tiktok.com/@vibra.demo" target="_blank" rel="noopener" aria-label="TikTok"><svg class="ico"><use href="#i-tiktok"/></svg></a>
-            <a href="https://www.instagram.com/vibra.demo" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ico"><use href="#i-instagram"/></svg></a>
-            <a href="https://wa.me/381600000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ico"><use href="#i-whatsapp"/></svg></a>
+            <a href="#kontakt" data-link="instagram" aria-label="Instagram" title="Instagram"><svg class="ico"><use href="#i-instagram"/></svg></a>
+            <a href="#kontakt" data-link="tiktok" aria-label="TikTok" title="TikTok"><svg class="ico"><use href="#i-tiktok"/></svg></a>
+            <a href="#kontakt" data-link="facebook" aria-label="Facebook" title="Facebook"><svg class="ico"><use href="#i-facebook"/></svg></a>
           </div>
         </div>
       </div>
 
       <form class="contact-form reveal" style="--d:.1s" id="contactForm" novalidate>
         <h3>Pošaljite upit</h3>
-        <p>Odgovaramo u najkraćem roku, obično istog radnog dana.</p>
+        <p>Popunite polja, a poruka se otvara spremna u vašem mejl programu.</p>
         <div class="form-row">
           <div class="field">
             <input type="text" id="f-name" name="name" placeholder=" " required autocomplete="name">
@@ -1246,10 +1275,10 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
         </div>
         <div class="field">
           <select id="f-topic" name="topic">
-            <option>Slušanje kataloga</option>
-            <option>Kupovina pesme</option>
-            <option>Studijsko snimanje</option>
-            <option>Produkcija, miks i mastering</option>
+            <option>Privatno slušanje</option>
+            <option>Klasični autorski katalog</option>
+            <option>Savremeni koncept katalog</option>
+            <option>Produkcija u studiju agencije</option>
             <option>Nešto drugo</option>
           </select>
           <label for="f-topic">Šta vas zanima</label>
@@ -1260,8 +1289,8 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
           <label for="f-msg">Vaša poruka</label>
         </div>
         <div class="form-foot">
-          <small>Slanjem forme pristajete da vas kontaktiramo u vezi sa vašim upitom.</small>
-          <button type="submit" class="btn btn-primary">Pošaljite zahtev <svg class="ico"><use href="#i-send"/></svg></button>
+          <small>Poruku šaljete sami, iz svog mejla. Sajt ne čuva vaše podatke.</small>
+          <button type="submit" class="btn btn-primary">Pripremi poruku <svg class="ico"><use href="#i-send"/></svg></button>
         </div>
       </form>
     </div>
@@ -1293,8 +1322,8 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
       </div>
       <span class="map-tag">Mesto za Google mapu</span>
       <div class="map-label">
-        <div><strong>VIBRA studio</strong><span>Novi Sad, Srbija</span></div>
-        <a class="btn btn-ghost btn-sm" href="https://www.google.com/maps/search/?api=1&query=Novi+Sad" target="_blank" rel="noopener">Otvori u Google mapama <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <div><strong>Atelje Hita</strong><span>Novi Sad, Srbija</span></div>
+        <a class="btn btn-ghost btn-sm" href="https://www.google.com/maps/search/?api=1&query=Novi+Sad" data-link="map">Otvori u Google mapama <svg class="ico"><use href="#i-arrow"/></svg></a>
       </div>
     </div>
   </div>
@@ -1307,46 +1336,45 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="#home" class="logo" aria-label="VIBRA — početna">
+        <a href="#home" class="logo" aria-label="Atelje Hita — početna">
           <span class="logo-mark"><svg viewBox="0 0 24 24"><path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 11v2"/></svg></span>
-          <span class="logo-text">VIBRA<small>Demo studio</small></span>
+          <span class="logo-text">ATELJE HITA<small>Ekskluzivni muzički katalog</small></span>
         </a>
-        <p>Gotove demo pesme za izvođače koji traže svoj sledeći hit. Tekst, muzika i studio — na jednom mestu, u Novom Sadu.</p>
+        <p>Ekskluzivni autorski katalog za izvođače, menadžere i produkcije.</p>
       </div>
       <div class="footer-col">
         <h4>Navigacija</h4>
         <ul>
-          <li><a href="#home">Početna</a></li>
-          <li><a href="#o-nama">O nama</a></li>
-          <li><a href="#tim">Naš tim</a></li>
-          <li><a href="#usluge">Usluge</a></li>
-          <li><a href="#kontakt">Kontakt</a></li>
+          <li><a href="#o-agenciji">O agenciji</a></li>
+          <li><a href="#katalog">Katalog</a></li>
+          <li><a href="#proces">Proces rada</a></li>
+          <li><a href="#kontakt">Kontakt i zakazivanje</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Kontakt</h4>
         <ul>
-          <li><a href="tel:+381600000000">+381 60 000 00 00</a></li>
-          <li><a href="mailto:info@vibra-demo.rs">info@vibra-demo.rs</a></li>
-          <li>Bulevar oslobođenja 00<br>21000 Novi Sad, Srbija</li>
+          <li><a href="#kontakt" data-link="phone" data-text="phone">+381 XX XXX XXXX</a></li>
+          <li><a href="mailto:kontakt@ateljehita.rs" data-link="email" data-text="email">kontakt@ateljehita.rs</a></li>
+          <li data-text="address">Ulica i broj, Novi Sad</li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Mreže</h4>
         <div class="social">
-          <a href="https://www.tiktok.com/@vibra.demo" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg class="ico"><use href="#i-tiktok"/></svg></a>
-          <a href="https://www.instagram.com/vibra.demo" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg class="ico"><use href="#i-instagram"/></svg></a>
-          <a href="https://wa.me/381600000000" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg class="ico"><use href="#i-whatsapp"/></svg></a>
-          <a href="mailto:info@vibra-demo.rs" aria-label="Email" title="Email"><svg class="ico"><use href="#i-mail"/></svg></a>
+          <a href="#kontakt" data-link="instagram" aria-label="Instagram" title="Instagram"><svg class="ico"><use href="#i-instagram"/></svg></a>
+          <a href="#kontakt" data-link="tiktok" aria-label="TikTok" title="TikTok"><svg class="ico"><use href="#i-tiktok"/></svg></a>
+          <a href="#kontakt" data-link="facebook" aria-label="Facebook" title="Facebook"><svg class="ico"><use href="#i-facebook"/></svg></a>
         </div>
       </div>
     </div>
 
-    <div class="footer-big" aria-hidden="true">VIBRA</div>
+    <div class="footer-big" aria-hidden="true">ATELJE HITA</div>
+
+    <p class="legal"><strong>Pravna napomena:</strong> Atelje Hita raspolaže klasičnim autorskim katalogom (originalni tekstovi i kompozicije sa notnim zapisom) kao i savremenim radnim katalogom (autorski tekstovi sa AI zvučnom simulacijom). Svaka pesma iz savremenog kataloga pre objavljivanja zahteva kompozitorsku doradu i živo studijsko snimanje – bilo u okviru produkcije naše agencije, bilo u studiju po izboru kupca – čime se obezbeđuje puna autorska zaštita dela kod Sokoja i HDS ZAMP-a.</p>
 
     <div class="footer-bottom">
-      <span>© <span id="year">2026</span> VIBRA demo studio. Sva prava zadržana.</span>
-      <span>Tekstovi: Vanja Čobanov · Produkcija: Jovan Adamov</span>
+      <span>© <span id="year">2026</span> ATELJE HITA — Ekskluzivni muzički katalog</span>
       <a href="#top">Nazad na vrh ↑</a>
     </div>
   </div>
@@ -1354,36 +1382,36 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
 
 <!-- ============ CHATBOT WIDGET (UI only) ============ -->
 <div class="chat" id="chat">
-  <div class="chat-panel" role="dialog" aria-label="VIBRA asistent" aria-hidden="true">
+  <div class="chat-panel" role="dialog" aria-label="Atelje Hita asistent" aria-hidden="true">
     <div class="chat-header">
       <span class="mini-av"><svg class="ico" style="color:#fff"><use href="#i-bot"/></svg></span>
-      <div><strong>VIBRA asistent</strong><span>Na mreži · odgovara za par minuta</span></div>
+      <div><strong>Atelje Hita asistent</strong><span>Odgovori na česta pitanja</span></div>
       <button class="chat-close" aria-label="Zatvori chat"><svg class="ico"><use href="#i-x"/></svg></button>
     </div>
     <div class="chat-body" aria-live="polite">
       <span class="msg-time">Danas</span>
-      <div class="msg bot">Zdravo! 👋 Ja sam VIBRA asistent.</div>
-      <div class="msg bot">Pitajte me o katalogu demo pesama, kupovini ili studijskom snimanju.</div>
+      <div class="msg bot">Zdravo! 👋 Dobro došli u Atelje Hita.</div>
+      <div class="msg bot">Izaberite pitanje o katalozima, slušanju pesama ili produkciji.</div>
       <div class="chips">
-        <button class="chip" type="button">Kako funkcioniše kupovina?</button>
-        <button class="chip" type="button">Studijsko snimanje</button>
-        <button class="chip" type="button">Zakazivanje slušanja</button>
+        <button class="chip" type="button">Kako da čujem pesme?</button>
+        <button class="chip" type="button">Koja je razlika između kataloga?</button>
+        <button class="chip" type="button">Gde snimam pesmu?</button>
       </div>
     </div>
     <form class="chat-input" autocomplete="off">
       <input type="text" placeholder="Napišite pitanje…" aria-label="Vaše pitanje">
       <button class="chat-send" type="submit" aria-label="Pošalji poruku"><svg class="ico"><use href="#i-send"/></svg></button>
     </form>
-    <p class="chat-note">Asistent je u probnom radu</p>
+    <p class="chat-note">Automatski odgovori. Za termin nam se javite direktno.</p>
   </div>
 
   <div class="chat-launcher">
     <div class="chat-peek">
       <div class="peek-head">
         <span class="mini-av"><svg class="ico" style="color:#fff"><use href="#i-bot"/></svg></span>
-        <div><strong>VIBRA asistent</strong><span>● Na mreži</span></div>
+        <div><strong>Atelje Hita asistent</strong><span>Česta pitanja</span></div>
       </div>
-      <p>Imate pitanje o demo pesmama? Tu smo da pomognemo.</p>
+      <p>Imate pitanje o katalogu ili slušanju pesama?</p>
       <button class="peek-input" type="button">Postavite pitanje… <svg class="ico"><use href="#i-send"/></svg></button>
     </div>
     <button class="chat-fab" aria-label="Otvori chat" aria-expanded="false">
@@ -1397,7 +1425,7 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
 <!-- Toast -->
 <div class="toast" role="status" aria-live="polite">
   <span class="info-ico"><svg class="ico"><use href="#i-send"/></svg></span>
-  <div><strong>Hvala, zahtev je poslat!</strong><span>Javićemo vam se u najkraćem roku.</span></div>
+  <div><strong></strong><span></span></div>
 </div>
 
 <script>
@@ -1409,6 +1437,44 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
   const clamp = (v, a, b) => Math.min(Math.max(v, a), b);
   const rand  = (a, b) => a + Math.random() * (b - a);
   const finePointer  = matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  /* =======================================================
+     PODACI AGENCIJE — menjate SAMO ovde, sajt se sam popuni.
+     Prazno '' znači: podatak još nije stigao.
+     ======================================================= */
+  const SITE = {
+    phone:     '',                        // npr. '+381 60 123 4567'
+    whatsapp:  '',                        // broj, npr. '+381 60 123 4567'
+    viber:     '',                        // broj, npr. '+381 60 123 4567'
+    email:     'kontakt@ateljehita.rs',
+    address:   '',                        // npr. 'Dunavska 1, Novi Sad'
+    instagram: '',                        // ceo link, npr. 'https://www.instagram.com/...'
+    tiktok:    '',
+    facebook:  '',
+    wikiKompozitor: 'https://en.wikipedia.org/wiki/Jovan_Adamov',
+    wikiPisac:      ''
+  };
+
+  const digits = v => v.replace(/\D/g, '');
+  const linkFor = {
+    phone:    v => 'tel:+' + digits(v),
+    whatsapp: v => 'https://wa.me/' + digits(v),
+    viber:    v => 'viber://chat?number=%2B' + digits(v),
+    email:    v => 'mailto:' + v
+  };
+  $$('[data-text]').forEach(el => { const v = SITE[el.dataset.text]; if (v) el.textContent = v; });
+  $$('[data-link]').forEach(a => {
+    const key = a.dataset.link;
+    if (key === 'map') {
+      a.href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(SITE.address || 'Novi Sad');
+    } else if (SITE[key]) {
+      a.href = linkFor[key] ? linkFor[key](SITE[key]) : SITE[key];
+    } else {                              // no data yet: tell the visitor instead of opening a wrong page
+      a.addEventListener('click', e => { e.preventDefault(); showToast('Uskoro', 'Ovaj podatak još nije dodat na sajt.'); });
+      return;
+    }
+    if (a.href.startsWith('http')) { a.target = '_blank'; a.rel = 'noopener'; }
+  });
 
   $('#year').textContent = new Date().getFullYear();
 
@@ -1472,7 +1538,7 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
     entries.forEach(en => {
       if (!en.isIntersecting) return;
       const id = '#' + en.target.id;
-      if (!navLinks.some(l => l.getAttribute('href') === id)) return;
+      if (id !== '#home' && !navLinks.some(l => l.getAttribute('href') === id)) return;
       navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === id));
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
@@ -1531,13 +1597,12 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
   const dotsBox = $('.track-count', player);
   const T = key => $(`[data-t="${key}"]`, player);
 
-  // TODO: zameniti stvarnim pesmama iz kataloga
+  // Songs are heard live only, so the player presents the catalogues and steps instead of tracks
   const tracks = [
-    { id: '027', title: 'Ponoć na Dunavu',      meta: 'Pop balada · 92 BPM · ženski vokal', dur: 208, a: '#a855f7', b: '#5b21b6', label: '#e879f9' },
-    { id: '014', title: 'Petrovaradinske noći', meta: 'Zabavna · 118 BPM · muški vokal',    dur: 185, a: '#7c3aed', b: '#312e81', label: '#a5b4fc' },
-    { id: '041', title: 'Neonska ljubav',       meta: 'Dens-pop · 124 BPM · ženski vokal',  dur: 174, a: '#e879f9', b: '#86198f', label: '#f0abfc' },
-    { id: '063', title: 'Tiho, kao kiša',       meta: 'Balada · 76 BPM · duet',             dur: 242, a: '#8b5cf6', b: '#1e1b4b', label: '#c4b5fd' },
-    { id: '078', title: 'Grad bez sna',         meta: 'Urban · 98 BPM · muški vokal',       dur: 197, a: '#c026d3', b: '#4a044e', label: '#d8b4fe' }
+    { id: 'KATALOG 1', title: 'Klasični autorski katalog', meta: 'Tekst + notni zapis',               dur: 208, a: '#a855f7', b: '#5b21b6', label: '#e879f9' },
+    { id: 'KATALOG 2', title: 'Savremeni koncept katalog', meta: 'Autorski tekst + AI-Assisted Demo', dur: 185, a: '#7c3aed', b: '#312e81', label: '#a5b4fc' },
+    { id: 'UŽIVO',     title: 'Privatno preslušavanje',    meta: 'Listening Session u agenciji',      dur: 174, a: '#e879f9', b: '#86198f', label: '#f0abfc' },
+    { id: 'STUDIO',    title: 'Gotov master snimak',       meta: 'Naš studio ili vaš tim',            dur: 242, a: '#8b5cf6', b: '#1e1b4b', label: '#c4b5fd' }
   ];
   let cur = 0, elapsed = 0, shownSec = -1;
   const fmt = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
@@ -1550,7 +1615,7 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
   }
   function paintTrack() {
     const t = tracks[cur];
-    T('badge').textContent = 'DEMO #' + t.id;
+    T('badge').textContent = t.id;
     T('title').textContent = t.title;
     T('meta').textContent  = t.meta;
     T('dur').textContent   = fmt(t.dur);
@@ -1759,6 +1824,7 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
   function buildDots() {
     dotsWrap.innerHTML = '';
     const pages = slides.length - spv + 1;
+    $('.t-controls').hidden = pages < 2;   // all cards visible -> no arrows needed
     for (let i = 0; i < pages; i++) {
       const d = document.createElement('button');
       d.className = 't-dot';
@@ -1813,16 +1879,18 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
   start();
 
   /* -------------------------------------------------------
-     7. CONTACT FORM (UI only)
+     7. CONTACT FORM (opens the visitor's mail app)
      ------------------------------------------------------- */
   const form  = $('#contactForm');
   const toast = $('.toast');
   let toastTimer;
-  const showToast = () => {
+  function showToast(title, text) {
+    $('strong', toast).textContent = title;
+    $('span:not(.info-ico)', toast).textContent = text;
     toast.classList.add('show');
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => toast.classList.remove('show'), 4200);
-  };
+  }
 
   form.addEventListener('submit', e => {
     e.preventDefault();
@@ -1833,8 +1901,11 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
       if (!valid) ok = false;
     });
     if (!ok) { const first = $('.invalid input, .invalid textarea', form); if (first) first.focus(); return; }
-    form.reset();
-    showToast();
+    // No server: open the visitor's mail app with the message already filled in
+    const val = id => $('#' + id, form).value.trim();
+    const body = `Ime i prezime: ${val('f-name')}\nTelefon: ${val('f-phone') || '-'}\nEmail: ${val('f-email')}\n\n${val('f-msg')}`;
+    location.href = `mailto:${SITE.email}?subject=${encodeURIComponent(val('f-topic'))}&body=${encodeURIComponent(body)}`;
+    showToast('Poruka je pripremljena', 'Pošaljite je iz svog mejl programa.');
   });
   $$('input, textarea', form).forEach(f => f.addEventListener('input', () => f.closest('.field').classList.remove('invalid')));
 
@@ -1849,11 +1920,11 @@ a.info-card:hover .info-ico{background:var(--grad);color:#fff;border-color:trans
   const chatIn   = $('input', chatForm);
 
   const replies = {
-    'Kako funkcioniše kupovina?': 'Izaberete demo iz kataloga, rezervišemo pesmu na vaše ime i nakon potpisivanja ugovora pesma postaje vaša — ekskluzivno.',
-    'Studijsko snimanje': 'Pesmu možete snimiti sami ili u našem studiju uz produkciju Jovana Adamova — od snimanja vokala do mastera.',
-    'Zakazivanje slušanja': 'Termin za slušanje kataloga zakazujete preko forme u sekciji Kontakt ili porukom na WhatsApp.'
+    'Kako da čujem pesme?': 'Pesme se slušaju uživo, na privatnom sastanku u agenciji u Novom Sadu. Termin zakazujete telefonom, preko WhatsApp-a ili mejlom.',
+    'Koja je razlika između kataloga?': 'Klasični katalog čine tekst i muzika sa kompletnim notnim zapisom. Savremeni katalog čine autorski tekst i radni demo napravljen pomoću AI alata, koji se zatim dorađuje u studiju.',
+    'Gde snimam pesmu?': 'Birate sami: u studiju naše agencije ili sa svojim timom i producentom.'
   };
-  const fallback = 'Hvala na poruci! Asistent je trenutno u probnom radu — za brz odgovor pišite nam na WhatsApp ili na info@vibra-demo.rs.';
+  const fallback = 'Na to pitanje nemam spreman odgovor. Javite nam se direktno preko sekcije Kontakt i zakazivanje.';
 
   const setChat = open => {
     chat.classList.toggle('open', open);
